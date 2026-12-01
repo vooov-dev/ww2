@@ -1,4 +1,5 @@
-import { watch as watching } from 'gulp';
+import gulp from 'gulp';
+const { watch: watching } = gulp;
 import scripts from './scripts.js';
 import styles from './styles.js';
 import html from './html.js';

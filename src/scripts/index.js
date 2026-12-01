@@ -23,6 +23,7 @@ import inputSelect from './modules/inputSelect.js';
 import { Fancybox } from '@fancyapps/ui';
 import { initBoughtItemsSlider } from './modules/boughtItemsSlider.js';
 import catalogTopNavigation from './modules/catalogTopNavigation.js';
+import mainMenu from './modules/mainMenu.js';
 
 
 window.collapse = Collapse;
@@ -93,6 +94,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	try {
 		// Label animation check
+		console.log('label')
 		labelAnimation();
 	} catch (error) {
 		console.error('Error initializing label animation:', error);
@@ -234,6 +236,12 @@ document.addEventListener('DOMContentLoaded', () => {
 		scrollMenu('#scroll-menu');
 	} catch (error) {
 		console.error('Error initializing scroll menu:', error);
+	}
+
+	try {
+		mainMenu();
+	} catch (error) {
+		console.error('Error initializing main menu:', error);
 	}
 
 	// Collapsing catalog menu item

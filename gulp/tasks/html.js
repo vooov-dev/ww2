@@ -1,6 +1,7 @@
 import browserSync from 'browser-sync';
 import dotenv from 'dotenv';
-import { dest, src } from 'gulp';
+import gulp from 'gulp';
+const { dest, src } = gulp;
 import plumber from 'gulp-plumber';
 import prettyHtml from 'gulp-pretty-html';
 import ssi from 'gulp-ssi';

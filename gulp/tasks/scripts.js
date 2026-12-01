@@ -1,5 +1,6 @@
 import path from 'path';
-import { src, dest, parallel } from 'gulp';
+import gulp from 'gulp';
+const { src, dest, parallel } = gulp;
 import webpack from 'webpack-stream';
 import webpackConfig from '../../webpack.config.js';
 import browserSync from 'browser-sync';

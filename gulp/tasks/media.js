@@ -1,4 +1,5 @@
-import { src, dest, parallel } from 'gulp';
+import gulp from 'gulp';
+const { src, dest, parallel } = gulp;
 import plumber from 'gulp-plumber';
 import plumberConfig from '../utils/plumberConfig.js';
 import changed from 'gulp-changed';
@@ -48,7 +49,7 @@ export function images() {
 			.pipe(plumber(plumberConfig('Images: Optimize')))
 			.pipe(changed('./app/assets/images'))
 			.pipe(imagemin({ verbose: true }))
-			.pipe(dest('./app/assets/images'), { base: './app/assets/images' })
+			.pipe(dest('./app/images'), { base: './app/images' })
 
 			.on('end', browserSync.reload)
 	);
@@ -62,16 +63,16 @@ export function icons() {
 		.pipe(changed('./app/assets/icons'))
 		.pipe(imagemin({ verbose: true }))
 		.pipe(svgSprite(svgSymbolConfig))
-		.pipe(dest('./app/assets/icons'), { base: './app/assets/icons' })
+		.pipe(dest('./app/images/icons'), { base: './app/images/icons' })
 		.pipe(src('./src/assets/icons/*.ico', { encoding: false }))
-		.pipe(dest('./app/assets/icons'), { base: './app/assets/icons' })
+		.pipe(dest('./app/images/icons'), { base: './app/images/icons' })
 		.pipe(
 			src(['./src/assets/icons/**/*', '!./src/assets/icons/**/*.ico'], {
 				encoding: false,
 			})
 		)
-		.pipe(dest('./app/assets/icons/single'), {
-			base: './app/assets/icons/single',
+		.pipe(dest('./app/images/icons/'), {
+			base: './app/images/icons/',
 		})
 		.on('end', browserSync.reload);
 }

@@ -172,10 +172,10 @@
 			width: 50px;
 			height: 50px;
 			background-color: white; /* Цвет иконки */
-			mask-image: url('../assets/icons/single/magnifer-plus.svg');
+			mask-image: url('../images/icons/magnifer-plus.svg');
 			mask-repeat: no-repeat;
 			mask-position: center;
-			-webkit-mask-image: url('../assets/icons/single/magnifer-plus.svg'); /* Для Safari */
+			-webkit-mask-image: url('../images/icons/magnifer-plus.svg'); /* Для Safari */
 			transition: all 0.3s cubic-bezier(0.38, 0.285, 0.465, 1.65);
 			opacity: 0;
 			z-index: 1;

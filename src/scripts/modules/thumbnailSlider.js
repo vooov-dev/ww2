@@ -8,7 +8,16 @@ export default function thumbnailSlider() {
 	});
 
 	// Устанавливаем класс для последнего видимого элемента в слайдере
-	for (const child of childrenThumbnailSlider) {
+	for (let i = 0; i < childrenThumbnailSlider.length; i++) {
+		const child = childrenThumbnailSlider[i];
+
+		if (
+			i == 0 &&
+			child.getBoundingClientRect().right <=
+				thumbnailSlider.getBoundingClientRect().right
+		)
+			break;
+
 		if (
 			child.getBoundingClientRect().left + 20 <
 			thumbnailSlider.getBoundingClientRect().right
@@ -23,6 +32,6 @@ export default function thumbnailSlider() {
 
 	containerWidth.style.setProperty(
 		'--container-width',
-		containerWidth.offsetWidth
+		containerWidth.offsetWidth,
 	);
 }

@@ -141,6 +141,7 @@ $spacers: map-merge(
 	--nav-dropdown-top: 50px;
 	--nav-dropdown-left: 300px;
 	--container-padding: calc(var(--bs-gutter-x) * 0.5);
+	--main-menu-transition: 0.25s;
 }
 @include media-breakpoint-down(xl) {
 	:root {
@@ -230,4 +231,34 @@ input:autofill {
 }
 .catalog-menu .collapse:not(.show) {
 	display: none !important;
+}
+
+@keyframes onAutoFillStart {
+	from {
+	}
+	to {
+	}
+}
+
+.auth-form__input-target:-webkit-autofill {
+	animation-name: onAutoFillStart;
+	animation-duration: 0.001s;
+	animation-iteration-count: 1;
+}
+
+#menu-second-level .tab-content {
+	background: none !important;
+}
+
+header .nav-item .active {
+	color: #367bc5 !important;
+}
+
+#menu-second-level .active {
+	display: flex !important
+;
+}
+
+#menu-second-level .tab-pane.active {
+	animation: show-hide 1.5s ease-out;
 }

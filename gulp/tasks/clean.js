@@ -1,4 +1,5 @@
-import gulp, { src, parallel, series } from 'gulp';
+import gulp from 'gulp';
+const { src, parallel, series } = gulp;
 import plumber from 'gulp-plumber';
 import plumberConfig from '../utils/plumberConfig.js'
 import gulpClean from 'gulp-clean';

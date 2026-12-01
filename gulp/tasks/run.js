@@ -1,4 +1,5 @@
-import { parallel, series } from 'gulp';
+import gulp from 'gulp';
+const { parallel, series } = gulp;
 import html from './html.js';
 import styles from './styles.js';
 import fonts from './fonts.js';

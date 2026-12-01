@@ -4,7 +4,8 @@
 	align-items: center;
 
 	padding: 70px;
-	background: linear-gradient(
+	background:
+		linear-gradient(
 			135deg,
 			rgba(255, 255, 255, 1) 0%,
 			rgba(255, 255, 255, 0) 46%
@@ -21,10 +22,10 @@
 	background-size: cover;
 
 	&_bg-1 {
-		--bg-image: url('../assets/images/auth/auth-bg.jpg');
+		--bg-image: url('../images/core/auth-bg.jpg');
 	}
 	&_bg-2 {
-		--bg-image: url('../assets/images/auth/auth-bg-2.jpg');
+		--bg-image: url('../images/core/auth-bg-2.jpg');
 	}
 }
 .auth-block {
@@ -62,6 +63,7 @@
 			border-bottom: 1px solid transparent;
 
 			transition: all 0.25s;
+			text-decoration: none !important;
 
 			&.active,
 			&:hover {
@@ -116,7 +118,9 @@
 		}
 		&:-webkit-autofill,
 		&:-webkit-autofill:focus {
-			transition: background-color 0s 600000s, color 0s 600000s !important;
+			transition:
+				background-color 0s 600000s,
+				color 0s 600000s !important;
 		}
 	}
 	label {
@@ -168,6 +172,9 @@
 	&__checkbox-wrapper:hover &__checkbox,
 	&__checkbox-wrapper input:focus + &__checkbox {
 		box-shadow: 0 0 0px 3px rgb(255 255 255 / 40%);
+	}
+	&__checkbox-wrapper &__checkbox:has(input:checked) {
+		color: white;
 	}
 	&__checkbox-wrapper input:checked + &__checkbox {
 		color: white;

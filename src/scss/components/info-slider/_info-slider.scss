@@ -34,7 +34,7 @@
 	}
 
 	&__flag {
-		background: url(../assets/images/flag.png) no-repeat center top;
+		background: url(../images/core/flag.png) no-repeat center top;
 		color: $primary;
 
 		font-family: 'Philosopher', serif;
@@ -74,10 +74,10 @@
 		}
 	}
 	.info-button-next::after {
-		mask-image: url('../assets/icons/single/chevron-right-solid.svg');
+		mask-image: url('../images/icons/chevron-right-solid.svg');
 	}
 	.info-button-prev::after {
-		mask-image: url('../assets/icons/single/chevron-left-solid.svg');
+		mask-image: url('../images/icons/chevron-left-solid.svg');
 	}
 
 	.img-fluid {

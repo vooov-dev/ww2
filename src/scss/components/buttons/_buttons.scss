@@ -35,14 +35,14 @@
 	min-height: 46px;
 	padding: var(--btn-padding-x);
 
-	& > button {
+	& > button, & > a {
 		font-size: 1.25rem;
+		display: flex !important;
+		align-items: center;
 	}
 
 	@include media-breakpoint-down(lg) {
-		& > button {
-			border-radius: var(--bs-border-radius) !important;
-
+		& > button, & > a {
 			&::after {
 				display: none;
 			}
@@ -120,7 +120,6 @@
 	}
 
 	svg {
-		flex-shrink: 0;
 		width: 20px;
 		height: 20px;
 		color: $primary;

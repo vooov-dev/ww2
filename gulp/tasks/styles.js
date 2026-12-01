@@ -1,4 +1,5 @@
-import { src, dest, series, parallel } from 'gulp';
+import gulp from 'gulp';
+const { src, dest, series, parallel } = gulp;
 import sourceMaps from 'gulp-sourcemaps';
 import gulpSass from 'gulp-sass';
 import * as compilerSass from 'sass';
